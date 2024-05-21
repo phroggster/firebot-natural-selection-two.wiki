@@ -1,0 +1,1 @@
+[Effects](https://github.com/phroggster/firebot-natural-selection-two/wiki/Effects) | [Events](https://github.com/phroggster/firebot-natural-selection-two/wiki/Events) | [Variables](https://github.com/phroggster/firebot-natural-selection-two/wiki/Variables)
