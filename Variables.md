@@ -1,5 +1,5 @@
 ### Variables
-This plugin adds support for the following variables to Firebot:
+This plugin adds support for the following variables to [Firebot](https://firebot.app):
 
 | Variable | Description | Example Result(s) |
 |---|---|---|
